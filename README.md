@@ -50,9 +50,9 @@ The **AI Sound Effects & Audio Generation** market is estimated at **$2.8–4.2B
 
 ## 🔬 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page. Star counts as of Dec 2026.*
+*Sorted by GitHub_Stars (descending). Each badge links to the repo's stargazers page. Stars_Counts as of Dec 2026.*
 
-| ⭐ Stars | 🏷️ Project | 📝 Description | 🔗 Link | 📄 License |
+| ⭐ GitHub_Stars | 🏷️ Project | 📝 Description | 🔗 Link | 📄 License |
 |---------|------------|----------------|---------|------------|
 | [![Stars](https://img.shields.io/github/stars/facebookresearch/audiocraft?style=social&color=white)](https://github.com/facebookresearch/audiocraft/stargazers) | **AudioCraft (Meta)** | Library for audio generation: MusicGen (text-to-music), AudioGen (text-to-SFX), EnCodec (compression). Production-ready, actively maintained. | [🔗](https://github.com/facebookresearch/audiocraft) | MIT |
 | [![Stars](https://img.shields.io/github/stars/coqui-ai/TTS?style=social&color=white)](https://github.com/coqui-ai/TTS/stargazers) | **Coqui TTS** | Deep learning toolkit for Text-to-Speech, voice cloning, multi-lingual. Battle-tested in research & production. | [🔗](https://github.com/coqui-ai/TTS) | MPL-2.0 |
@@ -97,7 +97,7 @@ The **AI Sound Effects & Audio Generation** market is estimated at **$2.8–4.2B
 
 1. **Fork** the repo.
 2. **Add/edit entries** in `README.md` (follow existing table format).
-3. **Include:** name, link, 1–2 sentence description, pricing/free-tier (SaaS), stars (OSS), license, category (SaaS/OSS).
+3. **Include:** name, link, 1–2 sentence description, pricing/free-tier (SaaS), GitHub_Stars (OSS), license, category (SaaS/OSS).
 4. **Submit PR** with a short explanation.
 
 ⭐ **Star the repo** if you find it useful!
@@ -136,3 +136,12 @@ Your support keeps this resource updated and honest. Let's make AI sound design 
 ---
 
 *Made for sound designers, video editors, game developers, and AI researchers evaluating AI sound effect generation options.*
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Realistic-Soud-Effect-With-AI&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Realistic-Soud-Effect-With-AI_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Realistic-Soud-Effect-With-AI_growth.svg">
+  </picture>
+</a>
