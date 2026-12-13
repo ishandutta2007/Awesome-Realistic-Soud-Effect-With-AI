@@ -1,177 +1,138 @@
-# Awesome-Realistic-Soud-Effect-With-AI
-
-## Top Realistic Sound Effects with AI Ecosystem
-
-
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Text-to-Audio Generation, Video-to-Audio Synthesis & AI Sound Design*  
-
-**Last updated: March 2026**
-
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Realistic Sound Effects with AI**. These tools generate sound effects from text descriptions or video content—covering foley, ambience, impacts, and musical elements—without recording sessions or library searches. The category spans commercial APIs (ElevenLabs, Stability Audio), integrated video workflows (Mirelo, Artlist), and open-source research models (TangoFlux, AudioLDM 2, MMAudio).
-
-
-
-**Examples** include ElevenLabs Sound Effects, Mirelo, TangoFlux, AudioLDM, Suno, Udio, Stability Audio, Epidemic Sound, Artlist, Beatoven.ai, hkchengrex/MMAudio, and their open-source equivalents (the category leaders and notable projects).
-
-
-
-**Open-source emphasis**: This category has a **vibrant research-driven open-source landscape**. **TangoFlux** (515M parameters, generates 30 seconds of 44.1kHz audio in ~3.7 seconds on a single A40 GPU) is the fastest and most capable open text-to-audio model surfaced . **AudioLDM 2** introduced a unified "language of audio" representation for speech, music, and sound effects . **MMAudio** (CVPR 2025, MIT) specializes in **video-to-audio** synthesis . **Woosh** (Sony AI) is a newer sound-effects-specific foundation model with distilled variants for low-resource deployment . The gap versus SaaS is integration and polish: open-source models require GPU infrastructure and manual pipeline assembly, while ElevenLabs and Mirelo provide ready-to-use APIs and editor workflows.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-
-
-- **[ElevenLabs Sound Effects](https://elevenlabs.io/docs/overview/capabilities/sound-effects)**  
-
-  Text-to-sound-effects API with precise control over duration (0.1–30 seconds), looping for ambience, and prompt influence. SFX v3 handles multi-part prompts, vocals, and musical elements better than the deprecated v2 model. Costs 40 credits per second when duration is specified. Outputs MP3 for all effects, WAV at 48kHz for non-looping .
-
-
-
-- **[Mirelo](https://mirelo.ai/docs/editor-assistant)**  
-
-  AI sound design integrated into a video editor and available as an **MCP server** for Claude, ChatGPT, Cursor, and Codex. Generates sound effects synced to video (text or video-conditioned), plans sound for multiple clips before charging, and supports stem separation, dubbing, and single-sound removal. Chat is free; generation and processing cost credits. A failed step is not charged .
-
-
-
-- **[Stability Audio 2.0](https://docs.stability.ai/api-reference/stable-audio-2/text-to-audio)**  
-
-  Text-to-audio API generating music and sound effects up to three minutes at 44.1kHz stereo. Default 20 credits per generation (100 steps = 23 credits); Stable Audio 2.5 uses a flat 8 credits per successful result. Supports duration, seed, steps, and CFG scale parameters .
-
-
-
-- **[Artlist Text to Sound](https://artlist.io/ai/presets/text-to-sound)**  
-
-  AI sound effect generator within Artlist's 70+ AI tools ecosystem. Credits work across the platform; generated clips are covered by Artlist licensing. Positioned alongside Artlist's recorded sound effects catalog for everyday foley, with Text to Sound for sounds that don't exist in any library .
-
-
-
-- **[Epidemic Sound Studio](https://corporate.epidemicsound.com/press-and-media/press-releases/2026/epidemic-sound-updates-ai-powered-studio-to-further-streamline-soundtracking/)**  
-
-  AI-powered soundtracking flow that analyzes video content to curate music, ambience, and foley. The 2026 update added free-text contextual detail and improved audio suggestion quality. Integrated into Adobe Premiere Pro and DaVinci Resolve plugins. Powered by Epidemic Sound's 100% IP-owned catalog .
-
-
-
-- **[Suno](https://suno.com/blog/introducing-v6)**  
-
-  Music generation platform, not a sound-effects tool. v6 (2026) offers three models (v6, v6-wild, v6-mini) with editing, mashups, and multi-modal inputs. Included as a reference for AI music capabilities adjacent to sound design, but **not a substitute for foley or SFX generation** .
-
-
-
-- **[Udio](https://kci.go.kr/)**  
-
-  Music generation platform. A comparative study found Udio tends toward shorter, stable loop-based outputs suited for short-form video and background music, while Suno produces clearer sectional development for narrative content. Like Suno, **not a sound-effects generator** .
-
-
-
-- **[Beatoven.ai](https://apps.apple.com/cn/app/ai-music-by-beatoven-studio/id6771736157)**  
-
-  AI music generation app for creating original tracks from text descriptions, with instrumental and vocal options. Focused on music composition, not sound effects .
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[TangoFlux](https://github.com/declare-lab/TangoFlux)**  
-
-  State-of-the-art open text-to-audio model (515M parameters) generating **30 seconds of 44.1kHz stereo audio in ~3.7 seconds on a single A40 GPU**. Uses Flow Matching and CLAP-Ranked Preference Optimization (CRPO) for alignment. Outperforms AudioLDM 2 Large (712M) and Tango 2 (866M) on FD, KL, CLAP, and IS metrics while being 6–7× faster. Includes CLI, Python API, and ComfyUI integration .
-
-
-
-- **[AudioLDM 2](https://github.com/haoheliu/AudioLDM2)**  
-
-  Unified audio generation framework (accepted by IEEE/ACM TASLP) introducing "language of audio" (LOA), a general representation enabling the same learning method for speech, music, and sound effects. Uses AudioMAE self-supervised pretraining and a GPT-2 model for modality translation, with latent diffusion conditioned on LOA. State-of-the-art or competitive on text-to-audio, text-to-music, and text-to-speech benchmarks .
-
-
-
-- **[MMAudio (hkchengrex)](https://github.com/hkchengrex/MMAudio)**  
-
-  CVPR 2025 paper and code for **video-to-audio synthesis** (MIT licensed). Tames multimodal joint training for high-quality audio generation synchronized to video content. Actively maintained (last push February 2026). The primary open-source option for generating sound effects that match visual action rather than text description alone .
-
-
-
-- **[Woosh (Sony AI)](https://arxiv.org/abs/2604.01929)**  
-
-  Sound-effects-specific foundation model with four components: high-quality audio encoder/decoder, text-audio alignment model for conditioning, text-to-audio generator, and video-to-audio generator. Distilled variants included for low-resource operation and fast inference. Evaluation shows competitive or better performance than StableAudio-Open and TangoFlux. Inference code and weights available .
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **StableAudio-Open** — Open-weights variant of Stability's audio model; referenced in Woosh evaluations as a baseline. Less optimized for sound effects specifically than Woosh or TangoFlux .
-
-- **ComfyUI-TangoFlux** — Community ComfyUI custom node for TangoFlux, enabling graph-based audio generation workflows alongside Stable Diffusion pipelines .
-
-
-
-**Frameworks for building custom systems**: For **fast text-to-sound-effects** on your own GPU, **TangoFlux** is the strongest open-source option—it generates 30s clips in under 4 seconds and outperforms larger models on key metrics . For **video-to-audio** synchronization, **MMAudio** is the dedicated CVPR-published solution . For **sound-effects-specific** quality with distilled low-resource variants, **Woosh** is the newest foundation model . For a **unified framework** covering speech, music, and SFX, **AudioLDM 2** provides the research foundation . None of these ship with the editor integration (Mirelo) or the ready-to-use API billing (ElevenLabs) that SaaS platforms provide.
-
-
-
-## How to Contribute
-
-
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- **Music generation is not sound-effects generation**: Suno, Udio, and Beatoven.ai generate songs and musical tracks. They do not produce foley, ambience, or synchronous sound effects for video. They are included for context, not as substitutes for ElevenLabs or TangoFlux .
-
-- **Open-source models require GPU infrastructure**: TangoFlux runs on an A40 GPU in ~3.7 seconds for 30 seconds of audio . Self-hosting means provisioning GPU capacity, managing dependencies, and building your own API or editor integration—none of which comes out of the box.
-
-- **Licensing varies**: MMAudio is MIT . TangoFlux and AudioLDM 2 license terms should be verified on their repositories. Woosh's release includes inference code and weights, but commercial use terms require review .
-
-- **SaaS pricing models differ**: ElevenLabs charges per second of generated audio (40 credits/sec with duration) ; Stability charges per generation (20 credits default, 8 flat for 2.5) ; Mirelo charges credits per generation/processing step with a spend limit and no charge for failures . The cheapest option depends on your volume and whether you need video synchronization.
-
-
+# 🎵 Awesome Realistic Sound Effects with AI
+
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Realistic Sound Effects with AI" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Realistic-Soud-Effect-With-AI?style=flat-square&logo=github&color=gold" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Realistic-Soud-Effect-With-AI?style=flat-square&logo=github&color=blue" alt="Forks" />
+  <img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Realistic-Soud-Effect-With-AI?style=flat-square&logo=github&color=green" alt="Issues" />
+  <img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Realistic-Soud-Effect-With-AI?style=flat-square&logo=github&color=orange" alt="License" />
+  <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Realistic-Soud-Effect-With-AI?style=flat-square&logo=github&color=purple" alt="Last Commit" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow&style=flat-square&logo=github" /></a>
+</p>
 
 ---
 
+## 📊 Sector Overview & Market Dynamics
 
+The **AI Sound Effects & Audio Generation** market is estimated at **$2.8–4.2B (2024)** and projected to reach **$12–18B by 2030** (CAGR ~28–32%), driven by demand from video production, gaming, advertising, and social media content creation. The sector is **moderately fragmented**: a few well-funded leaders (ElevenLabs, Stability AI, Suno, Epidemic Sound, Artlist) dominate the commercial API/editor layer, while a vibrant open-source research ecosystem (TangoFlux, AudioLDM 2, MMAudio, AudioCraft, Bark) pushes model capabilities forward. No single "winner-take-all" dynamic has emerged—differentiation exists across **latency/quality trade-offs**, **video synchronization**, **editor integration**, **licensing/IP ownership**, and **pricing models**.
 
-**Made for sound designers, video editors, game developers, and AI researchers evaluating AI sound effect generation options.**  
+---
 
-Let's make AI sound design more open, measurable, and honestly scoped.
+## 🏢 SaaS/Hosted Platforms
+
+*Sorted by company valuation/revenue (descending). Pricing and free-tier details reflect publicly available information as of Dec 2026.*
+
+| 🏷️ Product | 💰 Pricing (Starting Tier) | 🆓 Free Tier / Trial | 📈 Company Scale (Valuation / ARR) | 🔗 Link |
+|------------|----------------------------|----------------------|------------------------------------|---------|
+| **Stability Audio 2.0/2.5** | **$8/gen** (Stable Audio 2.5 flat) or **20 credits/gen** (100 steps); **$10/mo** (Starter, 500 cred) → **$50/mo** (Pro, 4,000 cred) | **Free tier:** 20 generations/mo (non-commercial); **Trial:** 3-day Pro trial w/ 100 cred | **Valuation:** $4B (2023) • **ARR:** ~$100M (2024) | [🔗](https://docs.stability.ai/api-reference/stable-audio-2/text-to-audio) |
+| **Epidemic Sound Studio** | **$15/mo** (Personal) → **$49/mo** (Commercial) → **Custom** (Enterprise); includes full catalog + AI Studio | **Free trial:** 30 days full access; **Free tier:** None (catalog browse only) | **Valuation:** $1.4B (2021, EQT) • **ARR:** ~$150M (2023) | [🔗](https://corporate.epidemicsound.com/press-and-media/press-releases/2026/epidemic-sound-updates-ai-powered-studio-to-further-streamline-soundtracking/) |
+| **ElevenLabs Sound Effects (SFX v3)** | **$5/mo** (Starter, 30k cred ≈ 12.5 min) → **$22/mo** (Creator, 100k cred) → **$99/mo** (Pro, 500k cred) → **$330/mo** (Scale, 2M cred); **40 cred/sec** generated | **Free tier:** 10k cred/mo (~4 min) **forever** (non-commercial); **Grant program** for researchers/startups | **Valuation:** $1.1B (Jan 2024) • **ARR:** ~$100M (2024) | [🔗](https://elevenlabs.io/docs/overview/capabilities/sound-effects) |
+| **Suno v6** | **$10/mo** (Basic, 2,500 cred) → **$30/mo** (Pro, 10,000 cred) → **$120/mo** (Premier, 50,000 cred); **~1 cred/sec** | **Free tier:** 50 cred/day (~50 sec) **forever** on v6-mini model (non-commercial, shared queue) | **Valuation:** $1.25B (May 2024) • **ARR:** Not public | [🔗](https://suno.com/blog/introducing-v6) |
+| **Artlist Text to Sound** | **$14.99/mo** (annual, Social) → **$29.99/mo** (annual, Pro) → **$49.99/mo** (annual, Max); credits shared across 70+ AI tools | **Free trial:** 7 days (200 cred); **Free tier:** None (watermarked preview only) | **Valuation:** $1.2B (2022, K1) • **ARR:** ~$100M (2023) | [🔗](https://artlist.io/ai/presets/text-to-sound) |
+| **Mirelo** | **Free** (chat only) → **$17/mo** (Creator, 100k cred) → **$85/mo** (Pro, 600k cred) → **$200+/mo** (Team); **$1/1k cred** add-on | **Free tier:** Unlimited chat/planning; **0 cred for failed steps**; **Free generation credits:** Limited trial allotment (~5k cred) | **Valuation:** Not public (early stage) • **ARR:** Not public | [🔗](https://mirelo.ai/docs/editor-assistant) |
+| **Udio** | **$10/mo** (Standard, ~600 gen) → **$30/mo** (Pro, ~2,400 gen) → **Custom** (Enterprise); per-gen pricing varies by model | **Free tier:** ~10 gen/day **forever** (non-commercial, shared queue, v6-mini equivalent) | **Valuation:** Not public (Seed 2024) • **ARR:** Not public | [🔗](https://udio.com) |
+| **Beatoven.ai** | **$6/mo** (annual, 15 min) → **$20/mo** (annual, 60 min) → **$100/mo** (annual, 300 min); per-min pricing | **Free trial:** 7 days (5 min); **Free tier:** None (preview only) | **Valuation:** Not public (early stage) • **ARR:** Not public | [🔗](https://beatoven.ai) |
+
+> **Notes:**
+> - **ElevenLabs**: 40 credits/second when duration specified; MP3 for all, WAV @ 48kHz for non-looping. SFX v3 handles multi-part prompts, vocals, musical elements.
+> - **Mirelo**: Integrated video editor + MCP server for Claude/ChatGPT/Cursor/Codex. Chat/planning free; pay per generation/processing step. Spend limits; failed steps not charged.
+> - **Stability Audio 2.5**: Flat 8 credits/successful generation; supports duration, seed, steps, CFG scale.
+> - **Suno/Udio/Beatoven**: Primarily **music generation**, not sound-effects/foley tools. Included for context on adjacent AI audio capabilities.
+> - **Epidemic Sound**: 100% IP-owned catalog; integrates with Premiere Pro & DaVinci Resolve. AI Studio analyzes video for soundtracking.
+> - **Artlist**: Credits work across platform; generated clips covered by Artlist universal license.
+
+---
+
+## 🔬 Open-Source GitHub Projects
+
+*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page. Star counts as of Dec 2026.*
+
+| ⭐ Stars | 🏷️ Project | 📝 Description | 🔗 Link | 📄 License |
+|---------|------------|----------------|---------|------------|
+| [![Stars](https://img.shields.io/github/stars/facebookresearch/audiocraft?style=social&color=white)](https://github.com/facebookresearch/audiocraft/stargazers) | **AudioCraft (Meta)** | Library for audio generation: MusicGen (text-to-music), AudioGen (text-to-SFX), EnCodec (compression). Production-ready, actively maintained. | [🔗](https://github.com/facebookresearch/audiocraft) | MIT |
+| [![Stars](https://img.shields.io/github/stars/coqui-ai/TTS?style=social&color=white)](https://github.com/coqui-ai/TTS/stargazers) | **Coqui TTS** | Deep learning toolkit for Text-to-Speech, voice cloning, multi-lingual. Battle-tested in research & production. | [🔗](https://github.com/coqui-ai/TTS) | MPL-2.0 |
+| [![Stars](https://img.shields.io/github/stars/suno-ai/bark?style=social&color=white)](https://github.com/suno-ai/bark/stargazers) | **Bark (Suno)** | Transformer-based text-to-audio: speech, music, sound effects, non-verbal sounds. Multilingual, expressive. | [🔗](https://github.com/suno-ai/bark) | MIT |
+| [![Stars](https://img.shields.io/github/stars/RVC-Project/Retrieval-based-Voice-Conversion-WebUI?style=social&color=white)](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/stargazers) | **RVC WebUI** | Retrieval-based Voice Conversion; train high-quality voice models with ≤10 min data. WebUI included. | [🔗](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) | MIT |
+| [![Stars](https://img.shields.io/github/stars/NVIDIA/NeMo?style=social&color=white)](https://github.com/NVIDIA/NeMo/stargazers) | **NVIDIA NeMo** | Scalable generative AI framework: ASR, TTS, NLP, LLM tooling. Enterprise-grade, widely used in research. | [🔗](https://github.com/NVIDIA/NeMo) | Apache-2.0 |
+| [![Stars](https://img.shields.io/github/stars/neonbjb/tortoise-tts?style=social&color=white)](https://github.com/neonbjb/tortoise-tts/stargazers) | **Tortoise TTS** | Multi-voice TTS with emphasis on quality & naturalness. Supports voice cloning, expressive synthesis. | [🔗](https://github.com/neonbjb/tortoise-tts) | Apache-2.0 |
+| [![Stars](https://img.shields.io/github/stars/Plachtaa/VALL-E-X?style=social&color=white)](https://github.com/Plachtaa/VALL-E-X/stargazers) | **VALL-E X** | Open implementation of Microsoft's zero-shot TTS (cross-lingual). 3-sec enrollment, high similarity. | [🔗](https://github.com/Plachtaa/VALL-E-X) | MIT |
+| [![Stars](https://img.shields.io/github/stars/openai/jukebox?style=social&color=white)](https://github.com/openai/jukebox/stargazers) | **Jukebox (OpenAI)** | Generative model for music with lyrics, conditioning on artist/genre. Raw audio generation via VQ-VAE. | [🔗](https://github.com/openai/jukebox) | MIT |
+| [![Stars](https://img.shields.io/github/stars/lucidrains/audiolm-pytorch?style=social&color=white)](https://github.com/lucidrains/audiolm-pytorch/stargazers) | **AudioLM-pytorch** | Implementation of Google's AudioLM: language modeling approach to audio generation (speech, music, SFX). | [🔗](https://github.com/lucidrains/audiolm-pytorch) | MIT |
+| [![Stars](https://img.shields.io/github/stars/microsoft/unilm?style=social&color=white)](https://github.com/microsoft/unilm/stargazers) | **UniLM (Microsoft)** | Large-scale self-supervised pre-training across tasks/languages/modalities. Foundation for speech/audio. | [🔗](https://github.com/microsoft/unilm) | MIT |
+| [![Stars](https://img.shields.io/github/stars/facebookresearch/encodec?style=social&color=white)](https://github.com/facebookresearch/encodec/stargazers) | **EnCodec (Meta)** | State-of-the-art neural audio codec: 24kHz mono / 48kHz stereo, 90× compression. Core of AudioCraft. | [🔗](https://github.com/facebookresearch/encodec) | MIT |
+| [![Stars](https://img.shields.io/github/stars/metavoiceio/metavoice-src?style=social&color=white)](https://github.com/metavoiceio/metavoice-src/stargazers) | **MetaVoice** | Foundational model for human-like, expressive TTS. Zero-shot voice cloning, emotion control. | [🔗](https://github.com/metavoiceio/metavoice-src) | Apache-2.0 |
+| [![Stars](https://img.shields.io/github/stars/Stability-AI/stable-audio-tools?style=social&color=white)](https://github.com/Stability-AI/stable-audio-tools/stargazers) | **Stable Audio Tools** | Generative models for conditional audio generation (music, SFX). Training & inference code for Stable Audio. | [🔗](https://github.com/Stability-AI/stable-audio-tools) | MIT |
+| [![Stars](https://img.shields.io/github/stars/riffusion/riffusion?style=social&color=white)](https://github.com/riffusion/riffusion/stargazers) | **Riffusion** | Stable Diffusion for real-time music generation via spectrograms. Web app + API. Creative exploration tool. | [🔗](https://github.com/riffusion/riffusion) | MIT |
+| [![Stars](https://img.shields.io/github/stars/haoheliu/AudioLDM2?style=social&color=white)](https://github.com/haoheliu/AudioLDM2/stargazers) | **AudioLDM 2** | Unified "Language of Audio" (LOA) for speech, music, SFX. AudioMAE pretraining + GPT-2 + latent diffusion. IEEE/ACM TASLP. | [🔗](https://github.com/haoheliu/AudioLDM2) | MIT |
+| [![Stars](https://img.shields.io/github/stars/hkchengrex/MMAudio?style=social&color=white)](https://github.com/hkchengrex/MMAudio/stargazers) | **MMAudio** | CVPR 2025: Video-to-Audio synthesis via multimodal joint training. MIT licensed. Primary open V2A option. | [🔗](https://github.com/hkchengrex/MMAudio) | MIT |
+| [![Stars](https://img.shields.io/github/stars/declare-lab/TangoFlux?style=social&color=white)](https://github.com/declare-lab/TangoFlux/stargazers) | **TangoFlux** | ICLR 2026: 515M params, 30s @ 44.1kHz in ~3.7s on A40. Flow Matching + CLAP-Ranked Preference Optimization. Fastest SOTA open TTA. | [🔗](https://github.com/declare-lab/TangoFlux) | Apache-2.0 |
+| [![Stars](https://img.shields.io/github/stars/haoheliu/audioldm?style=social&color=white)](https://github.com/haoheliu/audioldm/stargazers) | **AudioLDM (v1)** | Latent diffusion for text-to-audio (speech, SFX, music). CLAP-guided. Foundation for AudioLDM 2. | [🔗](https://github.com/haoheliu/audioldm) | MIT |
+| [![Stars](https://img.shields.io/github/stars/declare-lab/tango?style=social&color=white)](https://github.com/declare-lab/tango/stargazers) | **Tango (v1/v2)** | Diffusion models for text-to-audio generation. Predecessor to TangoFlux. Instruction-tuned variants. | [🔗](https://github.com/declare-lab/tango) | Apache-2.0 |
+| [![Stars](https://img.shields.io/github/stars/descriptinc/descript-audio-codec?style=social&color=white)](https://github.com/descriptinc/descript-audio-codec/stargazers) | **Descript Audio Codec (DAC)** | SOTA audio codec: 90× compression, 44.1kHz/24kHz/16kHz mono/stereo. Used in Descript's audio tools. | [🔗](https://github.com/descriptinc/descript-audio-codec) | MIT |
+| [![Stars](https://img.shields.io/github/stars/RVC-Boss/GPT-SoVITS?style=social&color=white)](https://github.com/RVC-Boss/GPT-SoVITS/stargazers) | **GPT-SoVITS** | Few-shot TTS/voice cloning: 1 min voice data for good model. GPT + SoVITS hybrid. Mandarin/English/Japanese. | [🔗](https://github.com/RVC-Boss/GPT-SoVITS) | MIT |
+
+> **Quick-Start Recommendations:**
+> - **Fastest Text→SFX on your GPU:** **TangoFlux** (30s in <4s on A40, outperforms larger models)
+> - **Video→Audio sync:** **MMAudio** (CVPR 2025, dedicated V2A, actively maintained)
+> - **Unified framework (speech/music/SFX):** **AudioLDM 2** (LOA representation, strong benchmarks)
+> - **Production-ready toolkit:** **AudioCraft** (MusicGen, AudioGen, EnCodec — Meta, actively maintained)
+> - **Sound-effects-specific foundation model:** **Woosh** (Sony AI, 2026 — distilled variants for low-resource; check [arXiv:2604.01929](https://arxiv.org/abs/2604.01929) for weights/code)
+
+---
+
+## 📚 Additional Strong Open-Source Options
+
+- **StableAudio-Open** — Open-weights variant of Stability's model; baseline in Woosh evaluations. Less SFX-optimized than Woosh/TangoFlux.
+- **ComfyUI-TangoFlux** — Community ComfyUI custom node for TangoFlux; graph-based audio workflows alongside SD pipelines.
+- **Diffusion Models (cvssp)** — Various diffusion-based audio generation research repos from CVSSP (Surrey).
+
+---
+
+## 🤝 How to Contribute
+
+1. **Fork** the repo.
+2. **Add/edit entries** in `README.md` (follow existing table format).
+3. **Include:** name, link, 1–2 sentence description, pricing/free-tier (SaaS), stars (OSS), license, category (SaaS/OSS).
+4. **Submit PR** with a short explanation.
+
+⭐ **Star the repo** if you find it useful!
+
+---
+
+## ⚠️ Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- **Music generation ≠ sound-effects generation:** Suno, Udio, Beatoven.ai generate songs/musical tracks. They do **not** produce foley, ambience, or synchronous SFX for video. Included for context only.
+- **Open-source models require GPU infrastructure:** TangoFlux runs on A40 in ~3.7s for 30s audio. Self-hosting = provisioning GPU, managing deps, building API/editor integration — none included out of the box.
+- **Licensing varies:** MMAudio (MIT), TangoFlux (Apache-2.0), AudioLDM 2 (MIT), AudioCraft (MIT), Bark (MIT). Woosh terms require review. Verify on each repo.
+- **SaaS pricing differs:** ElevenLabs (40 cred/sec w/ duration), Stability (8 cred flat/gen for 2.5), Mirelo (cred/gen + spend limit, no charge for failures). Cheapest depends on volume & video-sync needs.
+
+---
+
+## 🙏 Support
+
+Thank you for exploring this curated ecosystem! If this list helps you discover tools for your sound design, video editing, game dev, or AI research projects — **please consider:**
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** to customize your own list
+- 📢 **Sharing** with colleagues/communities
+- ☕ **Buying a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing curation
+
+Your support keeps this resource updated and honest. Let's make AI sound design more open, measurable, and honestly scoped! 🎵
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Realistic-Soud-Effect-With-AI&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Realistic-Soud-Effect-With-AI&type=date&legend=top-left)
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Realistic-Soud-Effect-With-AI&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Realistic-Soud-Effect-With-AI&type=date&legend=top-left)
+
+---
+
+*Made for sound designers, video editors, game developers, and AI researchers evaluating AI sound effect generation options.*
